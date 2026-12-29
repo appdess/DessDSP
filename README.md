@@ -6,7 +6,11 @@
 
 **Mac beta in testing** · Apple silicon · Standalone · Audio Unit · VST3
 
-I’m a musician building DessAmp with AI as an experiment. The Mac version will be free. [Open an issue](https://github.com/appdess/DessDSP/issues/new) if something breaks or you have an idea. [Releases](https://github.com/appdess/DessDSP/releases) will carry verified builds when they are ready.
+I’m Alexander Dess. I play guitar, and I built DessAmp with OpenAI Codex as an experiment. The Mac version will be free. [Open an issue](https://github.com/appdess/DessDSP/issues/new) if something breaks or you have an idea. [Releases](https://github.com/appdess/DessDSP/releases) will carry verified builds when they are ready.
+
+## Plug in
+
+Select your interface in Preferences. Click **Match** beside Input and play your loudest chords for five seconds. DessAmp sets a fixed input trim. If the interface clips, lower its gain and try again.
 
 ## Two ways to build an amp
 
@@ -33,7 +37,7 @@ Start at 23% and 1 cm. Move the mic toward the rim, pull it back, or switch the 
 | [![Pitch, Sweep, Wah, Comp and Overdrive](docs/screenshots/pre-fx.webp)](docs/screenshots/pre-fx.webp) | [![EQ, Chorus, Delay and Reverb](docs/screenshots/post-fx.webp)](docs/screenshots/post-fx.webp) |
 | Pitch, Sweep, Wah, Comp, Overdrive | EQ, Chorus, Delay, Reverb |
 
-Use **Edit Pedals** to remove a pedal or bring it back. Shift stays in the top strip. Open **MIDI**, pick a control, choose **Learn** and move your controller.
+Press any footswitch to switch that pedal in or out. Hold **Sweep** and watch the bar rise, then release to bring the pitch back. Shift stays in the top strip. Open **MIDI**, pick a control, choose **Learn** and move your controller.
 
 <details>
 <summary>Show the MIDI assignments</summary>
@@ -42,8 +46,12 @@ Use **Edit Pedals** to remove a pedal or bring it back. Shift stays in the top s
 
 </details>
 
+## Double Take
+
+The original stays in time. **Delay** sets how late the copy plays. **Humanize** varies the copy’s timing and level as you pick, with a slow drift between notes. **Width** moves the two takes from the center to opposite sides. **Mix** runs from the original alone to the copy alone, with both at equal levels halfway.
+
 ## Get involved
 
-[Contribution guide](CONTRIBUTING.md) · [Issues](https://github.com/appdess/DessDSP/issues) · [Credits](CREDITS.md)
+[Contribution guide](CONTRIBUTING.md) · [Codex instructions](AGENTS.md) · [Issues](https://github.com/appdess/DessDSP/issues) · [Credits](CREDITS.md)
 
 This repository starts with the project overview and issue tracker. Source and downloads are still in preparation. Please keep private recordings and paid sound libraries out of public issues.
