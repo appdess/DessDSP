@@ -6,4 +6,4 @@ DessAmp builds on Steven Atkinson’s [Neural Amp Modeler](https://github.com/sd
 
 The Mac builds include the upstream copyright notices and license texts in `Contents/Resources/THIRD_PARTY_LICENSES`. Neural Amp Modeler and its core use the MIT license. Third-party components retain their own licenses.
 
-The editor screenshots show actual DessAmp controls. Sheffield Mix is Alexander’s cabinet recording. The eight DessCab responses are original synthetic designs. References to equipment and software identify what was used. The manufacturers do not sponsor DessDSP.
+The editor screenshots show actual DessAmp controls. Sheffield Mix is Alexander’s cabinet recording. Three 412, BASALT and Grove 412 are original synthetic responses made with DessCab. References to equipment and software identify what was used. The manufacturers do not sponsor DessDSP.
