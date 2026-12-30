@@ -4,11 +4,13 @@ My two favorite amps are my ENGL Fireball and my EVH 5150III Stealth. Lugging bo
 
 These days I prefer a quieter option. The kids are asleep by the time I get to play, so I put those two heavy, brutal amps in one plug-in. That’s **DessAmp**.
 
+**[Download DessAmp 0.2.3 for Mac](https://github.com/appdess/DessDSP/releases/tag/v0.2.3)** · Beta · Apple silicon · macOS 12 or later · Standalone, Audio Unit and VST3
+
 ![DessAmp running Vanta Lead, with Clean, Crunch, Lead and Fire along the bottom](docs/screenshots/vanta-lead.webp)
 
-**Private Mac beta** · Apple silicon · macOS 12 or later · Standalone, Audio Unit and VST3
+I’m Alexander Dess. DessDSP is where I work on guitar software with OpenAI Codex. DessAmp is free on Mac.
 
-I’m Alexander Dess. DessDSP is where I work on guitar software with OpenAI Codex. The Mac version of DessAmp will be free. [GitHub Releases](https://github.com/appdess/DessDSP/releases) · [Feedback and ideas](https://github.com/appdess/DessDSP/issues)
+[Installation and release notes](https://github.com/appdess/DessDSP/releases) · [Feedback and ideas](https://github.com/appdess/DessDSP/issues)
 
 ## Two ways to model an amp
 
