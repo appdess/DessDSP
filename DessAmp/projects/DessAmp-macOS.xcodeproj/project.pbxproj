@@ -1,0 +1,3449 @@
+// !$*UTF8*$!
+{
+	classes = {
+
+	};
+	objectVersion = 54;
+	archiveVersion = 1;
+	objects = {
+		4FB1F59320E4B013004157C8 = {
+			isa = PBXBuildFile;
+			fileRef = 4FB1F58620E4AFEF004157C8;
+		};
+		4F6369EB20A466470022C370 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6369E920A466470022C370;
+		};
+		4F78D8FA13B63BA50032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugLogger.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugLogger.h";
+		};
+		4F815991205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F815887205D50EB00393585;
+		};
+		4FBDD26520A319580054B111 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FDAC0EC207D76C600299363 = {
+			isa = PBXBuildFile;
+			fileRef = 4FDAC0E6207D76C600299363;
+		};
+		4F81597E205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158C5205D50EB00393585;
+		};
+		B8E22A0B220268C4007CBF4C = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_ProcessorBase.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugVST3_ProcessorBase.h";
+		};
+		4FDA1E102012CDB30027C868 = {
+			path = "../resources/resource.h";
+			isa = PBXFileReference;
+			name = "resource.h";
+			lastKnownFileType = "sourcecode.c.h";
+			sourceTree = "<group>";
+		};
+		4FAFFE5821495A4800A6E72D = {
+			isa = PBXBuildFile;
+			fileRef = 4F10D3D3203A6711003EF82A;
+			settings = {
+				COMPILER_FLAGS = "-Wno-shorten-64-to-32";
+			};
+		};
+		4F2FB13B2A0047420027AB66 = {
+			path = "RecursiveLinearFilter.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16D0B13B634BF001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-gdi.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-gdi.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F8C10E020BA2796006320CD = {
+			isa = PBXBuildFile;
+			fileRef = 4F8C10DE20BA2796006320CD;
+		};
+		4F3AE1DE12C0E5E2001FD7A4 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = YES;
+				MARKETING_VERSION = "0.2.5";
+				INFOPLIST_FILE = "../resources/DessAmp-AU-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = component;
+				OTHER_REZFLAGS = "-d ppc_$ppc -d i386_$i386 -I /System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Versions/A/Headers -I $CA_SDK/AudioUnits/AUPublic/AUBase";
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Manual;
+				PRODUCT_NAME = DessAmp;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_PLUGIN_DEFS)",
+					"$(EXTRA_AU_DEFS)",
+					"$(AU_DEFS)",
+					"$(inherited)",
+				);
+				OTHER_LDFLAGS = (
+					"$(AU_FRAMEWORKS)",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.audiounit.${BINARY_NAME}";
+				CURRENT_PROJECT_VERSION = "0.2.5";
+				REZ_SEARCH_PATHS = (
+					"/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Versions/A/Headers",
+					"$CA_SDK/AudioUnits/AUPublic/AUBase",
+				);
+			};
+			name = Release;
+		};
+		4F7C495C255DDFC400DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4949255DDF8600DF7588;
+		};
+		4FD16CF713B6343B001D0217 = {
+			isa = PBXGroup;
+			name = SWELL;
+			children = (
+				4F5C5F6A21BED08700E024A7,
+				4FD16D0213B63489001D0217,
+				4FD16D0313B63494001D0217,
+				4FD16D4513B635C8001D0217,
+				4FD16D4613B635C8001D0217,
+				4FD16D1513B634D2001D0217,
+				4FD16D0413B634AA001D0217,
+				4FD16D3913B63582001D0217,
+				4FD16D3B13B6358C001D0217,
+				4FD16D3D13B63595001D0217,
+				4FD16D4113B635AB001D0217,
+				4FD16D4313B635B2001D0217,
+				4FD16D3F13B635A0001D0217,
+				4FD16D2B13B6353C001D0217,
+				4FD16D3013B6355A001D0217,
+				4FD16D2213B6351C001D0217,
+				4FD16D0B13B634BF001D0217,
+				4FD16D1713B634E5001D0217,
+			);
+			sourceTree = "<group>";
+		};
+		4FD16D1513B634D2001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-ini.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "swell-ini.cpp";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4FD16D0213B63489001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-menugen.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "swell-menugen.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4FB1F58720E4AFEF004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsMac.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsMac.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F78D90313B63BA50032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugParameter.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugParameter.h";
+		};
+		4F690C9A203A345100A4A13E = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/APP/IPlugAPP_main.cpp";
+			explicitFileType = "sourcecode.cpp.objcpp";
+			name = "IPlugAPP_main.cpp";
+		};
+		4F10D3D1203A6700003EF82A = {
+			isa = PBXGroup;
+			name = RTAudioMidi;
+			children = (
+				4F10D3D7203A6719003EF82A,
+				4F10D3D6203A6719003EF82A,
+				4F10D3D3203A6711003EF82A,
+				4F10D3D2203A6710003EF82A,
+			);
+			sourceTree = "<group>";
+		};
+		4F3862EE2014BBEC0009F402 = {
+			path = "../NeuralAmpModeler.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "NeuralAmpModeler.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F2FB19E2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB14B2A0047420027AB66;
+		};
+		4F2FB13F2A0047420027AB66 = {
+			path = "NoiseGate.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F6FD2AD22675B6300FC59E6 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsCoreText.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsCoreText.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16D3913B63582001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-kb.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-kb.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4FD16D3F13B635A0001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-misc.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-misc.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F2FB1BB2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1522A0047420027AB66;
+		};
+		4FD52134202A5BD000A4D22A = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/AUv2/dfx-au-utilities.c";
+			lastKnownFileType = "sourcecode.c.c";
+			name = "dfx-au-utilities.c";
+		};
+		4FB1F58420E4AFEF004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsIOS_view.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsIOS_view.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FDAC0ED207D76C600299363 = {
+			isa = PBXBuildFile;
+			fileRef = 4FDAC0E6207D76C600299363;
+		};
+		4F6369E020A464BB0022C370 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6369DC20A464BB0022C370;
+			settings = {
+				COMPILER_FLAGS = "-fobjc-arc";
+			};
+		};
+		4F8158F7205D50EB00393585 = {
+			path = "ustring.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F8158D1205D50EB00393585 = {
+			path = "timer.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FB1F57F20E4AFEE004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsIOS.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsIOS.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FDAC0EA207D76C600299363 = {
+			isa = PBXBuildFile;
+			fileRef = 4FDAC0E6207D76C600299363;
+		};
+		4F2FB18A2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1462A0047420027AB66;
+		};
+		4FD16D1613B634D2001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D1513B634D2001D0217;
+		};
+		4F81597C205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158BF205D50EB00393585;
+		};
+		4F1A527F205D913200CF2908 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/APP/IPlugAPP.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugAPP.h";
+		};
+		4FB1F58820E4AFEF004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsMac_view.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsMac_view.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16A0913B63081001D0217 = {
+			path = "DessAmp.app";
+			isa = PBXFileReference;
+			includeInIndex = 0;
+			explicitFileType = "wrapper.application";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		4F690C9B203A345100A4A13E = {
+			isa = PBXBuildFile;
+			fileRef = 4F690C9A203A345100A4A13E;
+		};
+		4F9828DD140A9EB700F3FCC1 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = "0.2.5";
+				INFOPLIST_FILE = "../resources/DessAmp-VST3-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = vst3;
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(VST3_SDK)",
+				);
+				PRODUCT_NAME = DessAmp;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_PLUGIN_DEFS)",
+					"$(EXTRA_VST3_DEFS)",
+					"$(VST3_DEFS)",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.vst3.${BINARY_NAME}";
+				CURRENT_PROJECT_VERSION = "0.2.5";
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = Debug;
+		};
+		4F23BA1413B647E50097A67E = {
+			path = "../resources/DessAmp-macOS-Info.plist";
+			isa = PBXFileReference;
+			lastKnownFileType = "text.plist.xml";
+			name = "DessAmp-macOS-Info.plist";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F3AE1DC12C0E5E2001FD7A4 = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (
+				4F3AE1DD12C0E5E2001FD7A4,
+				4F3AE1DE12C0E5E2001FD7A4,
+				4F3AE1DF12C0E5E2001FD7A4,
+			);
+		};
+		4FB1F58520E4AFEF004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsWin.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsWin.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FB1F59120E4B011004157C8 = {
+			isa = PBXBuildFile;
+			fileRef = 4FB1F58620E4AFEF004157C8;
+		};
+		4F2FB19C2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB14B2A0047420027AB66;
+		};
+		4F8158E0205D50EB00393585 = {
+			path = "coreiids.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F5F344320C0226200487201 = {
+			isa = PBXBuildFile;
+			fileRef = 4F5F344020C0226200487201;
+		};
+		4F2FB14B2A0047420027AB66 = {
+			path = "convnet.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		AD20260813000000000000B1 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260813000000000000A1;
+		};
+		4F2FB1A82A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB14D2A0047420027AB66;
+		};
+		4FBCC1B41FD5AEB700EFE550 = {
+			alwaysOutOfDate = 1;
+			inputPaths = (
+			);
+			buildActionMask = 2147483647;
+			shellPath = "/bin/sh";
+			showEnvVarsInLog = 0;
+			outputPaths = (
+			);
+			isa = PBXShellScriptBuildPhase;
+			runOnlyForDeploymentPostprocessing = 0;
+			shellScript = "set -eu\npython3 -B ../scripts/prepare_resources-mac.py\n";
+			name = "Run Script - prepare_resources-mac.py";
+			files = (
+			);
+		};
+		4F9828DE140A9EB700F3FCC1 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = "0.2.5";
+				INFOPLIST_FILE = "../resources/DessAmp-VST3-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = vst3;
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(VST3_SDK)",
+				);
+				CODE_SIGN_STYLE = Manual;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_PLUGIN_DEFS)",
+					"$(EXTRA_VST3_DEFS)",
+					"$(VST3_DEFS)",
+					"$(inherited)",
+				);
+				PRODUCT_NAME = DessAmp;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.vst3.${BINARY_NAME}";
+				CURRENT_PROJECT_VERSION = "0.2.5";
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = Release;
+		};
+		4F35DEB0207E5C5A00867D8F = {
+			isa = PBXBuildFile;
+			fileRef = 4F35DEAB207E5C5A00867D8F;
+		};
+		4F5F344020C0226200487201 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugPaths.mm";
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "IPlugPaths.mm";
+		};
+		4F1A5282205D913300CF2908 = {
+			isa = PBXBuildFile;
+			fileRef = 4F1A5280205D913300CF2908;
+		};
+		4F03A54920A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/Drawing";
+			isa = PBXGroup;
+			name = Drawing;
+			children = (
+				4F6369DC20A464BB0022C370,
+			);
+			sourceTree = "<group>";
+		};
+		4F2FB1692A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13F2A0047420027AB66;
+		};
+		4FD16D0313B63494001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-dlggen.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "swell-dlggen.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		B885CBC52304AE7300D73128 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8F61A8202807B9003F2573;
+		};
+		AD20260726000000000000C1 = {
+			path = "conv1d.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F3AE17812C0E5E2001FD7A4 = {
+			productType = "com.apple.product-type.bundle";
+			productReference = 4F78DB5F13B6462B0032E0F3;
+			buildConfigurationList = 4F3AE1DC12C0E5E2001FD7A4;
+			productName = IPlugExampleAU;
+			isa = PBXNativeTarget;
+			buildPhases = (
+				4FBCC1A21FD59C7300EFE550,
+				4F3AE1A212C0E5E2001FD7A4,
+				4F25BECE12C61F47005D51F7,
+				4F3AE1DA12C0E5E2001FD7A4,
+				4FBDD26520A319580054B111,
+			);
+			dependencies = (
+			);
+			name = AU;
+			buildRules = (
+			);
+		};
+		4F3AE1DA12C0E5E2001FD7A4 = {
+			isa = PBXRezBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4FD52133202A5B9B00A4D22A,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F5C5F6A21BED08700E024A7 = {
+			path = "../../iPlug2/WDL/swell/swell-appstub.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-appstub.mm";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F25BECE12C61F47005D51F7 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F2FB1A92A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB14D2A0047420027AB66;
+		};
+		4F1A5289205D916F00CF2908 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/AUv2/IPlugAU.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugAU.h";
+		};
+		4FB1F57A20E4AFDA004157C8 = {
+			isa = PBXGroup;
+			name = Platforms;
+			children = (
+				4FB1F58420E4AFEF004157C8,
+				4FB1F57B20E4AFEE004157C8,
+				4FB1F57F20E4AFEE004157C8,
+				4FB1F58020E4AFEE004157C8,
+				4FB1F58820E4AFEF004157C8,
+				4FB1F58620E4AFEF004157C8,
+				4FB1F58720E4AFEF004157C8,
+				4FB1F58120E4AFEE004157C8,
+				4F6FD2AD22675B6300FC59E6,
+				4F6FD2AF22675B6300FC59E6,
+				4FB1F58220E4AFEE004157C8,
+				4FB1F58520E4AFEF004157C8,
+			);
+			sourceTree = "<group>";
+		};
+		4F8157DE205D50EA00393585 = {
+			path = source;
+			isa = PBXGroup;
+			children = (
+				4F8157DF205D50EA00393585,
+				4F8157E4205D50EA00393585,
+				4F8157EC205D50EA00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F9828DF140A9EB700F3FCC1 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				MARKETING_VERSION = "0.2.5";
+				INFOPLIST_FILE = "../resources/DessAmp-VST3-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = vst3;
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				HEADER_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(VST3_SDK)",
+				);
+				PRODUCT_NAME = DessAmp;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_PLUGIN_DEFS)",
+					"$(EXTRA_VST3_DEFS)",
+					"$(VST3_DEFS)",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.vst3.${BINARY_NAME}";
+				CURRENT_PROJECT_VERSION = "0.2.5";
+				DEAD_CODE_STRIPPING = YES;
+			};
+			name = Tracer;
+		};
+		4F6369E820A466470022C370 = {
+			path = "../../iPlug2/IGraphics/IControl.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IControl.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F1A527E205D911A00CF2908 = {
+			isa = PBXBuildFile;
+			fileRef = 4F1A527C205D911900CF2908;
+		};
+		4F2FB1632A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13E2A0047420027AB66;
+		};
+		4F5F344120C0226200487201 = {
+			isa = PBXBuildFile;
+			fileRef = 4F5F344020C0226200487201;
+		};
+		4F2FB1A62A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB14D2A0047420027AB66;
+		};
+		4F9828DC140A9EB700F3FCC1 = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (
+				4F9828DD140A9EB700F3FCC1,
+				4F9828DE140A9EB700F3FCC1,
+				4F9828DF140A9EB700F3FCC1,
+			);
+		};
+		4F03A55820A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphics.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IGraphics.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16A0813B63081001D0217 = {
+			productType = "com.apple.product-type.application";
+			productReference = 4FD16A0913B63081001D0217;
+			buildConfigurationList = 4FD16A0F13B63082001D0217;
+			productName = macOSApp;
+			isa = PBXNativeTarget;
+			buildPhases = (
+				4FBCC1B21FD5AE8500EFE550,
+				4FD16A0513B63081001D0217,
+				4FD16A0613B63081001D0217,
+			);
+			dependencies = (
+			);
+			name = APP;
+			buildRules = (
+			);
+		};
+		4FB1F57B20E4AFEE004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsIOS_view.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "IGraphicsIOS_view.mm";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16A0E13B63082001D0217 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				DEAD_CODE_STRIPPING = YES;
+				PRODUCT_NAME = DessAmp;
+				INFOPLIST_FILE = "../resources/DessAmp-macOS-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = app;
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				CODE_SIGN_STYLE = Manual;
+				OTHER_LDFLAGS = (
+					"$(APP_FRAMEWORKS)",
+					"$(inherited)",
+				);
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ENABLE_HARDENED_RUNTIME = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.app.${BINARY_NAME}";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_APP_DEFS)",
+					"$(APP_DEFS)",
+					"$(inherited)",
+				);
+			};
+			name = Tracer;
+		};
+		4F10D3D9203A6719003EF82A = {
+			isa = PBXBuildFile;
+			fileRef = 4F10D3D7203A6719003EF82A;
+			settings = {
+				COMPILER_FLAGS = "-Wno-shorten-64-to-32";
+			};
+		};
+		4F1A5280205D913300CF2908 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/APP/IPlugAPP.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugAPP.cpp";
+		};
+		4F23BA1313B647E50097A67E = {
+			path = "../resources/DessAmp-AU-Info.plist";
+			isa = PBXFileReference;
+			lastKnownFileType = "text.plist.xml";
+			name = "DessAmp-AU-Info.plist";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FFBB94120863E9300DDD0E7 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_Parameter.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugVST3_Parameter.h";
+		};
+		4F2FB14D2A0047420027AB66 = {
+			path = "lstm.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		9B5126BB8C8AC180004CF463 = {
+			path = "../Tone3000Picker.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "Tone3000Picker.mm";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F5C5F6B21BED08700E024A7 = {
+			isa = PBXBuildFile;
+			fileRef = 4F5C5F6A21BED08700E024A7;
+		};
+		4FD16A0513B63081001D0217 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DA5A00012608202600000001,
+				4F1B4AE42014D33600BC64D4,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FD16D3013B6355A001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-types.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "swell-types.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F2FB1752A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1402A0047420027AB66;
+		};
+		4FD52131202A5B9B00A4D22A = {
+			isa = PBXBuildFile;
+			fileRef = 4FD5212E202A5B9B00A4D22A;
+		};
+		4F10D3D6203A6719003EF82A = {
+			path = "../../iPlug2/Dependencies/IPlug/RTMidi/RtMidi.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "RtMidi.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F8157DF205D50EA00393585 = {
+			path = common;
+			isa = PBXGroup;
+			children = (
+				4F72201E225C1EB100FF0E7C,
+				4F8157E0205D50EA00393585,
+				4F8157E2205D50EA00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F6369E920A466470022C370 = {
+			path = "../../iPlug2/IGraphics/IControl.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IControl.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		089C1669FE841209C02AAC07 = {
+			buildConfigurationList = 1DEB913E08733D840010E9CD;
+			projectDirPath = "";
+			hasScannedForEncodings = 1;
+			projectRoot = "";
+			knownRegions = (
+				en,
+				ja,
+				fr,
+				de,
+				Base,
+			);
+			isa = PBXProject;
+			compatibilityVersion = "Xcode 6.3";
+			targets = (
+				4FD16A0813B63081001D0217,
+				4F9828AA140A9EB700F3FCC1,
+				4F3AE17812C0E5E2001FD7A4,
+			);
+			attributes = {
+				LastUpgradeCheck = 1420;
+			};
+			developmentRegion = en;
+			mainGroup = 089C166AFE841209C02AAC07;
+		};
+		4FF7B0D4156A825000E6CB12 = {
+			path = "../../common-mac.xcconfig";
+			isa = PBXFileReference;
+			lastKnownFileType = "text.xcconfig";
+			name = "common-mac.xcconfig";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F03A55920A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphics_include_in_plug_src.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphics_include_in_plug_src.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F81598A205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158F7205D50EB00393585;
+		};
+		4FD16A0F13B63082001D0217 = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (
+				4FD16A0C13B63082001D0217,
+				4FD16A0D13B63082001D0217,
+				4FD16A0E13B63082001D0217,
+			);
+		};
+		4FBCC1A21FD59C7300EFE550 = {
+			inputPaths = (
+			);
+			buildActionMask = 2147483647;
+			shellPath = "/bin/sh";
+			showEnvVarsInLog = 0;
+			outputPaths = (
+			);
+			isa = PBXShellScriptBuildPhase;
+			runOnlyForDeploymentPostprocessing = 0;
+			shellScript = "set -eu\npython3 -B ../scripts/prepare_resources-mac.py";
+			files = (
+			);
+			name = "Run Script - prepare_resources-mac.py";
+			alwaysOutOfDate = 1;
+		};
+		4F7C4949255DDF8600DF7588 = {
+			path = "IPopupMenuControl.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+		};
+		4FD16A0613B63081001D0217 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F2FB1A62A0047430027AB66,
+				B885CBC52304AE7300D73128,
+				4F10D3D9203A6719003EF82A,
+				4F6369DD20A464BB0022C370,
+				4F6369EB20A466470022C370,
+				4FD16D0513B634AA001D0217,
+				4FD16D1613B634D2001D0217,
+				4F5C5F6921BED05B00E024A7,
+				4FD16D3A13B63582001D0217,
+				4F5F344120C0226200487201,
+				4FD16D3C13B6358C001D0217,
+				4F7C4957255DDFC300DF7588,
+				4FD16D3E13B63595001D0217,
+				4F2FB1912A0047430027AB66,
+				4F2FB1BB2A0047430027AB66,
+				AD20260813000000000000B1,
+				AD20260813000000000000C1,
+				AD20260726000000000000B1,
+				AD20260726000000000000D1,
+				4FB1F59120E4B011004157C8,
+				4F7C4956255DDFC300DF7588,
+				4F5C5F6B21BED08700E024A7,
+				4F2FB1C42A0047430027AB66,
+				4F7C4955255DDFC300DF7588,
+				4FD16D4013B635A0001D0217,
+				4FD16D4213B635AB001D0217,
+				4FD16D4413B635B2001D0217,
+				4F690CA3203A45C700A4A13E,
+				4F2FB1552A0047420027AB66,
+				4F1A5282205D913300CF2908,
+				4F2FB1722A0047430027AB66,
+				4F2FB1872A0047430027AB66,
+				4F03A5AC20A4621100EBDFFB,
+				4F2EA978203A50EA008E4850,
+				4FAFFE5821495A4800A6E72D,
+				4F6FD2B122675B6300FC59E6,
+				4F690C9B203A345100A4A13E,
+				4F2FB1602A0047430027AB66,
+				4FB1F58920E4B004004157C8,
+				4F3862EF2014BBEC0009F402,
+				71E1492E94F10E0D82D2DA2D,
+				4F2FB19C2A0047430027AB66,
+				4F78D90B13B63BA50032E0F3,
+				4F35DEAD207E5C5A00867D8F,
+				4F2FB1B22A0047430027AB66,
+				4F2FB1692A0047430027AB66,
+				4F8C10E020BA2796006320CD,
+				AA341E1D2B9E5A530069C260,
+				4FF0A83221BE708700B2C9D1,
+				4F2FB17E2A0047430027AB66,
+				4F78D91813B63BA50032E0F3,
+				4FDAC0EA207D76C600299363,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F03A55620A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphicsLiveEdit.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsLiveEdit.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16A0C13B63082001D0217 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_APP_DEFS)",
+					"$(APP_DEFS)",
+					"$(inherited)",
+				);
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = "../resources/DessAmp-macOS-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = app;
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				OTHER_LDFLAGS = (
+					"$(APP_FRAMEWORKS)",
+					"$(inherited)",
+				);
+				PRODUCT_NAME = DessAmp;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.app.${BINARY_NAME}";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = YES;
+			};
+			name = Debug;
+		};
+		4F8158BE205D50EB00393585 = {
+			path = source;
+			isa = PBXGroup;
+			children = (
+				4F8158BF205D50EB00393585,
+				4F8158C1205D50EB00393585,
+				4F8158C5205D50EB00393585,
+				4F8158C7205D50EB00393585,
+				4F8158C9205D50EB00393585,
+				4F8158CC205D50EB00393585,
+				4F8158CE205D50EB00393585,
+				4F8158D1205D50EB00393585,
+				4F8158D3205D50EB00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F10D3D7203A6719003EF82A = {
+			path = "../../iPlug2/Dependencies/IPlug/RTMidi/RtMidi.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "RtMidi.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F78D8ED13B63BA40032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugAPIBase.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugAPIBase.cpp";
+		};
+		4F3AE1A212C0E5E2001FD7A4 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F2FB1942A0047430027AB66,
+				4F7C495F255DDFC500DF7588,
+				4F2FB1C72A0047430027AB66,
+				4F2FB1A92A0047430027AB66,
+				4F03A5AF20A4621100EBDFFB,
+				4F6369E020A464BB0022C370,
+				4F6369EE20A466470022C370,
+				AA341E202B9E5A530069C260,
+				4F2FB19F2A0047430027AB66,
+				4F1A528C205D916F00CF2908,
+				4F2FB1632A0047430027AB66,
+				4FD52131202A5B9B00A4D22A,
+				4F2FB1812A0047430027AB66,
+				4F2FB1582A0047420027AB66,
+				4F2FB18A2A0047430027AB66,
+				4F993F7423055C96000313AF,
+				4F2FB1BE2A0047430027AB66,
+				AD20260813000000000000B4,
+				AD20260813000000000000C4,
+				AD20260726000000000000B4,
+				AD20260726000000000000D4,
+				4F8C10E320BA2796006320CD,
+				4F6FD2B422675B6300FC59E6,
+				4FDAC0ED207D76C600299363,
+				4F78D94513B63BA50032E0F3,
+				4FB1F59320E4B013004157C8,
+				4F2FB16C2A0047430027AB66,
+				4FD52136202A5BD000A4D22A,
+				4F7C4960255DDFC500DF7588,
+				4F5F344420C0226200487201,
+				4F2FB1752A0047430027AB66,
+				4F7C495E255DDFC500DF7588,
+				4F35DEB0207E5C5A00867D8F,
+				4F78D95C13B63BA50032E0F3,
+				4F2FB1B52A0047430027AB66,
+				4FB1F58C20E4B006004157C8,
+				4F3862F22014BBEC0009F402,
+				9A88B3285812B69FEB90BDB3,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FD16D3D13B63595001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-menu.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-menu.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F8158BB205D50EB00393585 = {
+			path = "../../iPlug2/Dependencies/IPlug/VST3_SDK/base";
+			isa = PBXGroup;
+			name = base;
+			children = (
+				4F8158BE205D50EB00393585,
+				4F8158D5205D50EB00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F9828B8140A9EB700F3FCC1 = {
+			isa = PBXBuildFile;
+			fileRef = 4F78D8ED13B63BA40032E0F3;
+		};
+		4F10D3D2203A6710003EF82A = {
+			path = "../../iPlug2/Dependencies/IPlug/RTAudio/RtAudio.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "RtAudio.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F81588D205D50EB00393585 = {
+			path = "vstinitiids.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FDAC0E8207D76C600299363 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugQueue.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugQueue.h";
+		};
+		4F03A56820A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphicsStructs.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsStructs.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F2FB1622A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13E2A0047420027AB66;
+		};
+		4FDA600620B586AC00C49ABA = {
+			path = "../config/DessAmp-mac.xcconfig";
+			isa = PBXFileReference;
+			name = "DessAmp-mac.xcconfig";
+			lastKnownFileType = "text.xcconfig";
+			sourceTree = "<group>";
+		};
+		4F1B4AE42014D33600BC64D4 = {
+			isa = PBXBuildFile;
+			fileRef = 4F1B4AE32014D33600BC64D4;
+		};
+		4F8F61A7202807B9003F2573 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugProcessor.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugProcessor.h";
+		};
+		4F81598E205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F815881205D50EA00393585;
+		};
+		4F03A55720A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphics_include_in_plug_hdr.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphics_include_in_plug_hdr.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F78D8BD13B63A4E0032E0F3 = {
+			path = "../../iPlug2/WDL/wdltypes.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "wdltypes.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F8158BF205D50EB00393585 = {
+			path = "baseiids.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16A0D13B63082001D0217 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_APP_DEFS)",
+					"$(APP_DEFS)",
+					"$(inherited)",
+				);
+				DEAD_CODE_STRIPPING = YES;
+				INFOPLIST_FILE = "../resources/DessAmp-macOS-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = app;
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				HEADER_SEARCH_PATHS = "$(inherited)";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				OTHER_LDFLAGS = (
+					"$(APP_FRAMEWORKS)",
+					"$(inherited)",
+				);
+				PRODUCT_NAME = DessAmp;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.app.${BINARY_NAME}";
+				CODE_SIGN_STYLE = Manual;
+				ENABLE_HARDENED_RUNTIME = YES;
+			};
+			name = Release;
+		};
+		4FD52133202A5B9B00A4D22A = {
+			isa = PBXBuildFile;
+			fileRef = 4FD52130202A5B9B00A4D22A;
+		};
+		4F6D9DEB2016B7F7009E1E3E = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugPlatform.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugPlatform.h";
+		};
+		4F7C4947255DDF8600DF7588 = {
+			path = "ITextEntryControl.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+		};
+		528359A90D7F0C3A00577159 = {
+			baseConfigurationReference = 4FDA600620B586AC00C49ABA;
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				INFOPLIST_EXPAND_BUILD_SETTINGS = YES;
+				INSTALL_PATH = "/";
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				INSTALL_OWNER = root;
+				GCC_PREFIX_HEADER = "$IPLUG_PATH/IPlugOBJCPrefix.pch";
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				EXECUTABLE_EXTENSION = "";
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				DEPLOYMENT_LOCATION = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				INFOPLIST_PREPROCESS = NO;
+				CLANG_WARN_COMMA = YES;
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				WRAPPER_EXTENSION = "";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				SYMROOT = "../build-mac";
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				SDKROOT = "$(BASE_SDK_MAC)";
+				GCC_VERSION = "$(COMPILER)";
+				OTHER_LDFLAGS = (
+					"$(EXTRA_LNK_FLAGS)",
+					"$(ALL_FRAMEWORKS)",
+				);
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				INSTALL_GROUP = admin;
+				DEAD_CODE_STRIPPING = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"$(GCC_CFLAGS)",
+				);
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(EXTRA_INC_PATHS)",
+					"$(IPLUG_INC_PATHS)",
+				);
+				GCC_NO_COMMON_BLOCKS = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)";
+				LIBRARY_SEARCH_PATHS = "$(EXTRA_LIB_PATHS)";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				PRODUCT_NAME = "$(BINARY_NAME)";
+				GENERATE_PKGINFO_FILE = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_FUNCTION = NO;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				SKIP_INSTALL = NO;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(TRACER_DEFS)",
+					"$(EXTRA_TRACER_DEFS)",
+					"$(ALL_DEFS)",
+					"$(EXTRA_ALL_DEFS)",
+				);
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			};
+			name = Tracer;
+		};
+		4F815881205D50EA00393585 = {
+			path = "vstbus.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD52130202A5B9B00A4D22A = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/AUv2/IPlugAU.r";
+			lastKnownFileType = "sourcecode.rez";
+			name = "IPlugAU.r";
+		};
+		4FD16D3E13B63595001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D3D13B63595001D0217;
+		};
+		4F2FB1742A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1402A0047420027AB66;
+		};
+		4F81588E205D50EB00393585 = {
+			path = "vstnoteexpressiontypes.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F8157EC205D50EA00393585 = {
+			path = vst;
+			isa = PBXGroup;
+			children = (
+				4F81587E205D50EA00393585,
+				4F815881205D50EA00393585,
+				4F815885205D50EA00393585,
+				4F815887205D50EB00393585,
+				4F81588D205D50EB00393585,
+				4F81588E205D50EB00393585,
+				4F815890205D50EB00393585,
+				4F815892205D50EB00393585,
+				4F815894205D50EB00393585,
+				4F815896205D50EB00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4FDAC0E9207D76C600299363 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugTimer.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugTimer.h";
+		};
+		4F722020225C1EB100FF0E7C = {
+			isa = PBXBuildFile;
+			fileRef = 4F72201E225C1EB100FF0E7C;
+		};
+		4F2FB1892A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1462A0047420027AB66;
+		};
+		4FD16D3B13B6358C001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-miscdlg.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-miscdlg.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F8F61A8202807B9003F2573 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugProcessor.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugProcessor.cpp";
+		};
+		4F2FB1B42A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1512A0047420027AB66;
+		};
+		71E1492E94F10E0D82D2DA2D = {
+			isa = PBXBuildFile;
+			fileRef = 9B5126BB8C8AC180004CF463;
+			settings = {
+				COMPILER_FLAGS = "-fobjc-arc";
+			};
+		};
+		4F815885205D50EA00393585 = {
+			path = "vstcomponent.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F8157DB205D50EA00393585 = {
+			path = "../../iPlug2/Dependencies/IPlug/VST3_SDK/public.sdk";
+			isa = PBXGroup;
+			name = "public.sdk";
+			children = (
+				4F8157DE205D50EA00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F6369DD20A464BB0022C370 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6369DC20A464BB0022C370;
+			settings = {
+				COMPILER_FLAGS = "-fobjc-arc";
+			};
+		};
+		4FDAC0E6207D76C600299363 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugTimer.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugTimer.cpp";
+		};
+		4F7C495F255DDFC500DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4949255DDF8600DF7588;
+		};
+		4F8158CE205D50EB00393585 = {
+			path = "fstring.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F78D94513B63BA50032E0F3 = {
+			isa = PBXBuildFile;
+			fileRef = 4F78D8ED13B63BA40032E0F3;
+		};
+		4F2FB1602A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13E2A0047420027AB66;
+		};
+		4F8C10DE20BA2796006320CD = {
+			path = "../../iPlug2/IGraphics/IGraphicsEditorDelegate.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IGraphicsEditorDelegate.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F81591F205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8157E9205D50EA00393585;
+		};
+		4F2FB1C62A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1532A0047420027AB66;
+		};
+		4F78D8EC13B63BA40032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugAPIBase.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugAPIBase.h";
+		};
+		4F1F1BE9135B1F60003A5BB2 = {
+			path = "../../iPlug2/WDL/wdlendian.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "wdlendian.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F78D8D013B63B390032E0F3 = {
+			isa = PBXGroup;
+			name = IPlug;
+			children = (
+				4F78D9F913B63C920032E0F3,
+				4F78D9FA13B63CA10032E0F3,
+				4F3E69001409743C00C4D749,
+				4F78D8E613B63BA40032E0F3,
+				4F78D8E813B63BA40032E0F3,
+				4FBAA593207918230054E717,
+				4FD7C3A1203372AD009DBA2C,
+				4F35DEAB207E5C5A00867D8F,
+				4F35DEAC207E5C5A00867D8F,
+				4F78D8EC13B63BA40032E0F3,
+				4F78D8ED13B63BA40032E0F3,
+				4F8F61A7202807B9003F2573,
+				4F8F61A8202807B9003F2573,
+				4F78D90413B63BA50032E0F3,
+				4F78D90313B63BA50032E0F3,
+				4FDAC0E8207D76C600299363,
+				4FDAC0E6207D76C600299363,
+				4FDAC0E9207D76C600299363,
+				4F6D9DEB2016B7F7009E1E3E,
+				4F4237201FC852FE0067D58C,
+				4F4237231FC863060067D58C,
+				4F78D8FE13B63BA50032E0F3,
+				4F78D90513B63BA50032E0F3,
+				4F78D8FA13B63BA50032E0F3,
+				4FF3204F20B2BFAB00269268,
+				4F5F344020C0226200487201,
+			);
+			sourceTree = "<group>";
+		};
+		4FD16D3C13B6358C001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D3B13B6358C001D0217;
+		};
+		4F2FB1722A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1402A0047420027AB66;
+		};
+		4F2FB1392A0047420027AB66 = {
+			path = "../../AudioDSPTools/dsp";
+			isa = PBXGroup;
+			name = dsp;
+			children = (
+				4F2FB13E2A0047420027AB66,
+				4F2FB1402A0047420027AB66,
+				4F2FB13F2A0047420027AB66,
+				4F2FB13B2A0047420027AB66,
+				4F2FB1442A0047420027AB66,
+			);
+			sourceTree = "<group>";
+		};
+		4F3E693A1409747300C4D749 = {
+			path = "../resources/DessAmp-VST3-Info.plist";
+			isa = PBXFileReference;
+			name = "DessAmp-VST3-Info.plist";
+			lastKnownFileType = "text.plist.xml";
+			sourceTree = "<group>";
+		};
+		4F2FB1B52A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1512A0047420027AB66;
+		};
+		4F690CA0203A398900A4A13E = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/APP/IPlugAPP_host.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugAPP_host.h";
+		};
+		AD20260813000000000000B4 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260813000000000000A1;
+		};
+		4F03A54820A461FD00EBDFFB = {
+			isa = PBXGroup;
+			name = IGraphics;
+			children = (
+				4FB1F57A20E4AFDA004157C8,
+				4F63695120A463090022C370,
+				4F03A54920A4621000EBDFFB,
+				4F03A55720A4621000EBDFFB,
+				4F03A55920A4621000EBDFFB,
+				4F03A55C20A4621000EBDFFB,
+				4F03A55820A4621000EBDFFB,
+				4F03A55D20A4621000EBDFFB,
+				4F03A56A20A4621100EBDFFB,
+				4F03A55620A4621000EBDFFB,
+				4F03A56720A4621000EBDFFB,
+				4F03A56820A4621000EBDFFB,
+				4F993FE32306D581000313AF,
+				4F03A56920A4621100EBDFFB,
+				4F8C10DE20BA2796006320CD,
+				4F8C10DF20BA2796006320CD,
+				4F6369E920A466470022C370,
+				4F6369E820A466470022C370,
+			);
+			sourceTree = "<group>";
+		};
+		4FDA1E0F2012CDB30027C868 = {
+			path = "../resources/main.rc_mac_dlg";
+			isa = PBXFileReference;
+			name = "main.rc_mac_dlg";
+			lastKnownFileType = text;
+			sourceTree = "<group>";
+		};
+		4F03A56720A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphicsPopupMenu.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsPopupMenu.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F2FB1872A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1462A0047420027AB66;
+		};
+		4F8C10DF20BA2796006320CD = {
+			path = "../../iPlug2/IGraphics/IGraphicsEditorDelegate.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsEditorDelegate.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F1B4AE32014D33600BC64D4 = {
+			path = "../resources/DessAmp-macOS-MainMenu.xib";
+			isa = PBXFileReference;
+			lastKnownFileType = "file.xib";
+			name = "DessAmp-macOS-MainMenu.xib";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F2FB1B22A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1512A0047420027AB66;
+		};
+		4F81598C205D51CF00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F815896205D50EB00393585;
+		};
+		4F81598D205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F81587E205D50EA00393585;
+		};
+		4F8158CC205D50EB00393585 = {
+			path = "fstreamer.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F2FB1C72A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1532A0047420027AB66;
+		};
+		4F7C4954255DDF8600DF7588 = {
+			path = "IControls.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+		};
+		4F2EA977203A50E9008E4850 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/APP/IPlugAPP_dialog.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugAPP_dialog.cpp";
+		};
+		4F4237231FC863060067D58C = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugUtilities.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugUtilities.h";
+		};
+		52FBBED30D0CF143001C8B8A = {
+			usesTabs = 0;
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			isa = PBXFileReference;
+			fileEncoding = 4;
+			path = "../config.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "config.h";
+		};
+		4F2FB1812A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1442A0047420027AB66;
+		};
+		4F2FB1482A0047420027AB66 = {
+			path = "dsp.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F815973205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F81588D205D50EB00393585;
+		};
+		4F6369DF20A464BB0022C370 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6369DC20A464BB0022C370;
+			settings = {
+				COMPILER_FLAGS = "-fobjc-arc";
+			};
+		};
+		4F2FB1C42A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1532A0047420027AB66;
+		};
+		4F8158DE205D50EB00393585 = {
+			path = "conststringtable.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F9828B5140A9EB700F3FCC1 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4F81597C205D50EB00393585,
+				4FDAC0EC207D76C600299363,
+				4F7C495D255DDFC400DF7588,
+				B8E22A0C220268C4007CBF4C,
+				4F2FB1C62A0047430027AB66,
+				4F3862F12014BBEC0009F402,
+				35A3DC85E447487D83F73AE5,
+				4F81591F205D50EB00393585,
+				4F6FD2B322675B6300FC59E6,
+				4F815973205D50EB00393585,
+				4F7C495B255DDFC400DF7588,
+				4F81597E205D50EB00393585,
+				4F9828B8140A9EB700F3FCC1,
+				4F81597F205D50EB00393585,
+				4F2FB1802A0047430027AB66,
+				4F2FB1622A0047430027AB66,
+				4F2FB1BD2A0047430027AB66,
+				AD20260813000000000000B3,
+				AD20260813000000000000C3,
+				AD20260726000000000000B3,
+				AD20260726000000000000D3,
+				4F815919205D50EB00393585,
+				4F9828C1140A9EB700F3FCC1,
+				4F81591A205D50EB00393585,
+				4F815982205D50EB00393585,
+				4F2FB1B42A0047430027AB66,
+				4F815995205D51F000393585,
+				4F815983205D50EB00393585,
+				4F815989205D50EB00393585,
+				4FB1F58B20E4B006004157C8,
+				4F81598E205D51F000393585,
+				4F6369ED20A466470022C370,
+				4F35DEAF207E5C5A00867D8F,
+				4F81591E205D50EB00393585,
+				4F993F7323055C96000313AF,
+				4F2FB1572A0047420027AB66,
+				4F815986205D50EB00393585,
+				4F5F344320C0226200487201,
+				4F81598A205D50EB00393585,
+				4F2FB1A82A0047430027AB66,
+				4F7C495C255DDFC400DF7588,
+				AA341E1F2B9E5A530069C260,
+				4F815980205D50EB00393585,
+				4F815994205D51F000393585,
+				4F2FB16B2A0047430027AB66,
+				4F6369DF20A464BB0022C370,
+				4F815991205D51F000393585,
+				4F03A5AE20A4621100EBDFFB,
+				4F815987205D50EB00393585,
+				4F2FB19E2A0047430027AB66,
+				4F722020225C1EB100FF0E7C,
+				4FB1F59220E4B012004157C8,
+				4F81598D205D51F000393585,
+				4F81598C205D51CF00393585,
+				4F815984205D50EB00393585,
+				4F815990205D51F000393585,
+				4F815981205D50EB00393585,
+				4F815996205D51F000393585,
+				4F2FB1932A0047430027AB66,
+				4F815985205D50EB00393585,
+				4F2FB1892A0047430027AB66,
+				4F8C10E220BA2796006320CD,
+				4F81597D205D50EB00393585,
+				4F1A527E205D911A00CF2908,
+				4F815988205D50EB00393585,
+				4F815993205D51F000393585,
+				4F2FB1742A0047430027AB66,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AD20260813000000000000A3 = {
+			path = "container.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F815988205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158E0205D50EB00393585;
+		};
+		4F6369DC20A464BB0022C370 = {
+			path = "IGraphicsNanoVG_src.m";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.objc";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F7C495E255DDFC500DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4954255DDF8600DF7588;
+		};
+		4F2FB1932A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1482A0047420027AB66;
+		};
+		4F03A5AE20A4621100EBDFFB = {
+			isa = PBXBuildFile;
+			fileRef = 4F03A55820A4621000EBDFFB;
+		};
+		4F815985205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158DA205D50EB00393585;
+		};
+		4F81591E205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8157E8205D50EA00393585;
+		};
+		AD20260726000000000000B3 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260726000000000000C1;
+		};
+		4FB1F59220E4B012004157C8 = {
+			isa = PBXBuildFile;
+			fileRef = 4FB1F58620E4AFEF004157C8;
+		};
+		089C167CFE841241C02AAC07 = {
+			isa = PBXGroup;
+			name = Resources;
+			children = (
+				4F037D75261F9DB400A752B5,
+				4F1B4AE32014D33600BC64D4,
+				4FFF72B8214BB71400839091,
+				4FDA1E0F2012CDB30027C868,
+				4FDA1E0E2012CDB30027C868,
+				4FDA1E102012CDB30027C868,
+				4F23BA1413B647E50097A67E,
+				4F3E693A1409747300C4D749,
+				4F23BA1313B647E50097A67E,
+			);
+			sourceTree = "<group>";
+		};
+		AD20260813000000000000C3 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260813000000000000A3;
+		};
+		4FB1F58B20E4B006004157C8 = {
+			isa = PBXBuildFile;
+			fileRef = 4FB1F58120E4AFEE004157C8;
+		};
+		4F815989205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158E7205D50EB00393585;
+		};
+		4F2FB1462A0047420027AB66 = {
+			path = "util.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F6FD2B422675B6300FC59E6 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6FD2AF22675B6300FC59E6;
+		};
+		4FDA1E0E2012CDB30027C868 = {
+			path = "../resources/main.rc_mac_menu";
+			isa = PBXFileReference;
+			name = "main.rc_mac_menu";
+			lastKnownFileType = text;
+			sourceTree = "<group>";
+		};
+		4F35DEAF207E5C5A00867D8F = {
+			isa = PBXBuildFile;
+			fileRef = 4F35DEAB207E5C5A00867D8F;
+		};
+		4F2FB1942A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1482A0047420027AB66;
+		};
+		4F8158DC205D50EB00393585 = {
+			path = "../../iPlug2/Dependencies/IPlug/VST3_SDK/pluginterfaces";
+			isa = PBXGroup;
+			name = pluginterfaces;
+			children = (
+				4F8158DD205D50EB00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F03A5AF20A4621100EBDFFB = {
+			isa = PBXBuildFile;
+			fileRef = 4F03A55820A4621000EBDFFB;
+		};
+		4F815986205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158DB205D50EB00393585;
+		};
+		4F9828C1140A9EB700F3FCC1 = {
+			isa = PBXBuildFile;
+			fileRef = 4F78D90413B63BA50032E0F3;
+		};
+		4FFBB8F520863B0900DDD0E7 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_Processor.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugVST3_Processor.cpp";
+		};
+		4F993FE32306D581000313AF = {
+			path = "../../iPlug2/IGraphics/IGraphicsPrivate.h";
+			isa = PBXFileReference;
+			name = "IGraphicsPrivate.h";
+			lastKnownFileType = "sourcecode.c.h";
+			sourceTree = "<group>";
+		};
+		4F35DEAC207E5C5A00867D8F = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugPluginBase.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugPluginBase.h";
+		};
+		AD20260726000000000000D3 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260726000000000000C2;
+		};
+		4FF01719134E153A001447BA = {
+			path = "../../iPlug2/WDL/heapbuf.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "heapbuf.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F2FB1582A0047420027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13B2A0047420027AB66;
+		};
+		4F2FB1912A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1482A0047420027AB66;
+		};
+		4F03A5AC20A4621100EBDFFB = {
+			isa = PBXBuildFile;
+			fileRef = 4F03A55820A4621000EBDFFB;
+		};
+		4F815983205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158D1205D50EB00393585;
+		};
+		4FB1F58C20E4B006004157C8 = {
+			isa = PBXBuildFile;
+			fileRef = 4FB1F58120E4AFEE004157C8;
+		};
+		AA341E202B9E5A530069C260 = {
+			isa = PBXBuildFile;
+			fileRef = AA341E1B2B9E5A530069C260;
+		};
+		4F2FB1802A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1442A0047420027AB66;
+		};
+		4FF01613134E0BCD001447BA = {
+			isa = PBXGroup;
+			name = WDL;
+			children = (
+				4FD16CF713B6343B001D0217,
+				4F1F1BE9135B1F60003A5BB2,
+				4FF01719134E153A001447BA,
+				4FF016F4134E14E2001447BA,
+				4FF016F5134E14E2001447BA,
+				4FF016F6134E14E2001447BA,
+				4F78D8BD13B63A4E0032E0F3,
+				4F3D2B4520212D4E00842FF4,
+			);
+			sourceTree = "<group>";
+		};
+		4F8158DD205D50EB00393585 = {
+			path = base;
+			isa = PBXGroup;
+			children = (
+				4F8158DE205D50EB00393585,
+				4F8158E0205D50EB00393585,
+				4F8158E7205D50EB00393585,
+				4F8158F7205D50EB00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F815987205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158DE205D50EB00393585;
+		};
+		4F2FB1442A0047420027AB66 = {
+			path = "wav.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FF0A83221BE708700B2C9D1 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D0B13B634BF001D0217;
+		};
+		4F35DEAD207E5C5A00867D8F = {
+			isa = PBXBuildFile;
+			fileRef = 4F35DEAB207E5C5A00867D8F;
+		};
+		4F03A56A20A4621100EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphicsConstants.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsConstants.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F690CA3203A45C700A4A13E = {
+			isa = PBXBuildFile;
+			fileRef = 4F690CA2203A45C700A4A13E;
+		};
+		4F9828D7140A9EB700F3FCC1 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F8158DA205D50EB00393585 = {
+			path = "fcondition.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F815984205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158D3205D50EB00393585;
+		};
+		089C1671FE841209C02AAC07 = {
+			isa = PBXGroup;
+			name = Frameworks;
+			children = (
+				4F03A54820A461FD00EBDFFB,
+				4F78D8D013B63B390032E0F3,
+				4FF01613134E0BCD001447BA,
+			);
+			sourceTree = "<group>";
+		};
+		4FFBB8F320863B0900DDD0E7 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_Controller.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugVST3_Controller.h";
+		};
+		AD20260726000000000000C2 = {
+			path = "ring_buffer.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F4237201FC852FE0067D58C = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			path = "../../iPlug2/IPlug/IPlugConstants.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugConstants.h";
+		};
+		9A88B3285812B69FEB90BDB3 = {
+			isa = PBXBuildFile;
+			fileRef = 9B5126BB8C8AC180004CF463;
+			settings = {
+				COMPILER_FLAGS = "-fobjc-arc";
+			};
+		};
+		4F5C5F6921BED05B00E024A7 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D4613B635C8001D0217;
+		};
+		4FF3204F20B2BFAB00269268 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugPaths.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugPaths.h";
+		};
+		4F815981205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158CC205D50EB00393585;
+		};
+		4F81591A205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8157E2205D50EA00393585;
+		};
+		4F8157E8205D50EA00393585 = {
+			path = "macmain.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F2FB1452A0047420027AB66 = {
+			path = "../../NeuralAmpModelerCore/NAM";
+			isa = PBXGroup;
+			name = NAM;
+			children = (
+				AD20260813000000000000A1,
+				4F2FB1512A0047420027AB66,
+				AD20260726000000000000C1,
+				AD20260813000000000000A3,
+				4F2FB14B2A0047420027AB66,
+				4F2FB1482A0047420027AB66,
+				4F2FB1532A0047420027AB66,
+				4F2FB14D2A0047420027AB66,
+				AD20260726000000000000C2,
+				4F2FB1462A0047420027AB66,
+				4F2FB1522A0047420027AB66,
+			);
+			sourceTree = "<group>";
+		};
+		4F6FD2B322675B6300FC59E6 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6FD2AF22675B6300FC59E6;
+		};
+		AD20260813000000000000A1 = {
+			path = "a2_fast.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F78D9F913B63C920032E0F3 = {
+			isa = PBXGroup;
+			name = AUv2;
+			children = (
+				4FD52134202A5BD000A4D22A,
+				4FD52135202A5BD000A4D22A,
+				4FD5212E202A5B9B00A4D22A,
+				4FD52130202A5B9B00A4D22A,
+				4F1A528A205D916F00CF2908,
+				4F1A5289205D916F00CF2908,
+			);
+			sourceTree = "<group>";
+		};
+		4F3D2B4520212D4E00842FF4 = {
+			path = "../../iPlug2/WDL/wdl_base64.h";
+			isa = PBXFileReference;
+			name = "wdl_base64.h";
+			lastKnownFileType = "sourcecode.c.h";
+			sourceTree = "<group>";
+		};
+		1DEB914008733D840010E9CD = {
+			baseConfigurationReference = 4FDA600620B586AC00C49ABA;
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				INFOPLIST_EXPAND_BUILD_SETTINGS = YES;
+				INSTALL_PATH = "/";
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				INSTALL_OWNER = root;
+				GCC_PREFIX_HEADER = "$IPLUG_PATH/IPlugOBJCPrefix.pch";
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				EXECUTABLE_EXTENSION = "";
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				GCC_SYMBOLS_PRIVATE_EXTERN = YES;
+				DEPLOYMENT_LOCATION = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				INFOPLIST_PREPROCESS = NO;
+				CLANG_WARN_COMMA = YES;
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				WRAPPER_EXTENSION = "";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				GCC_GENERATE_DEBUGGING_SYMBOLS = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				SYMROOT = "../build-mac";
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				SDKROOT = "$(BASE_SDK_MAC)";
+				GCC_VERSION = "$(COMPILER)";
+				OTHER_LDFLAGS = (
+					"$(EXTRA_LNK_FLAGS)",
+					"$(ALL_FRAMEWORKS)",
+				);
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				INSTALL_GROUP = admin;
+				DEAD_CODE_STRIPPING = YES;
+				GENERATE_PROFILING_CODE = "$(PROFILE)";
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"$(GCC_CFLAGS)",
+				);
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(EXTRA_INC_PATHS)",
+					"$(IPLUG_INC_PATHS)",
+				);
+				GCC_NO_COMMON_BLOCKS = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)";
+				LIBRARY_SEARCH_PATHS = "$(EXTRA_LIB_PATHS)";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				PRODUCT_NAME = "$(BINARY_NAME)";
+				GENERATE_PKGINFO_FILE = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_WARN_UNDECLARED_SELECTOR = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				GCC_OPTIMIZATION_LEVEL = "$(RELEASE_OPTIMIZE)";
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_FUNCTION = NO;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				SKIP_INSTALL = NO;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(RELEASE_DEFS)",
+					"$(EXTRA_RELEASE_DEFS)",
+					"$(ALL_DEFS)",
+					"$(EXTRA_ALL_DEFS)",
+				);
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			};
+			name = Release;
+		};
+		4F8158DB205D50EB00393585 = {
+			path = "flock.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F3862F12014BBEC0009F402 = {
+			isa = PBXBuildFile;
+			fileRef = 4F3862ED2014BBEC0009F402;
+		};
+		4F815887205D50EB00393585 = {
+			path = "vstcomponentbase.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16D1713B634E5001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "swell.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4FFBB8F420863B0900DDD0E7 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_Processor.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugVST3_Processor.h";
+		};
+		4F35DEAB207E5C5A00867D8F = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugPluginBase.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugPluginBase.cpp";
+		};
+		4F2FB1572A0047420027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13B2A0047420027AB66;
+		};
+		AD20260726000000000000B1 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260726000000000000C1;
+		};
+		4F815982205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158CE205D50EB00393585;
+		};
+		4F993F7323055C96000313AF = {
+			isa = PBXBuildFile;
+			fileRef = 4F8F61A8202807B9003F2573;
+		};
+		4F8157E9205D50EA00393585 = {
+			path = "pluginfactory.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F78D8E813B63BA40032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlug_include_in_plug_src.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlug_include_in_plug_src.h";
+		};
+		AD20260813000000000000C1 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260813000000000000A3;
+		};
+		4FD5212E202A5B9B00A4D22A = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/AUv2/IPlugAU_view_factory.mm";
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "IPlugAU_view_factory.mm";
+		};
+		4F78D90B13B63BA50032E0F3 = {
+			isa = PBXBuildFile;
+			fileRef = 4F78D8ED13B63BA40032E0F3;
+		};
+		4F72201E225C1EB100FF0E7C = {
+			path = "commoniids.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F3E69001409743C00C4D749 = {
+			isa = PBXGroup;
+			name = VST3;
+			children = (
+				4F8157DA205D50B600393585,
+				B8EA6B932203868500D23A86,
+				4F1A527D205D911900CF2908,
+				4F1A527C205D911900CF2908,
+				4FFBB94120863E9300DDD0E7,
+				4F472105209B37A100A0A0A8,
+				4FFBB8F220863B0900DDD0E7,
+				4FFBB8F320863B0900DDD0E7,
+				4F9C097E224D26B40050309D,
+				4FFBB8F520863B0900DDD0E7,
+				4FFBB8F420863B0900DDD0E7,
+				B8E22A0A220268C4007CBF4C,
+				B8E22A0B220268C4007CBF4C,
+			);
+			sourceTree = "<group>";
+		};
+		4F3862F22014BBEC0009F402 = {
+			isa = PBXBuildFile;
+			fileRef = 4F3862ED2014BBEC0009F402;
+		};
+		4F6FD2B122675B6300FC59E6 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6FD2AF22675B6300FC59E6;
+		};
+		4F03A56920A4621100EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphicsUtilities.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphicsUtilities.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F1A527C205D911900CF2908 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugVST3.cpp";
+		};
+		4F690CA2203A45C700A4A13E = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/APP/IPlugAPP_host.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugAPP_host.cpp";
+		};
+		AD20260726000000000000D1 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260726000000000000C2;
+		};
+		4F2FB1402A0047420027AB66 = {
+			path = "ImpulseResponse.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F993F7423055C96000313AF = {
+			isa = PBXBuildFile;
+			fileRef = 4F8F61A8202807B9003F2573;
+		};
+		4FFBB8F220863B0900DDD0E7 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_Controller.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugVST3_Controller.cpp";
+		};
+		4F815919205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8157E0205D50EA00393585;
+		};
+		4F2FB1552A0047420027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13B2A0047420027AB66;
+		};
+		4FBAA593207918230054E717 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugDelegate_select.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugDelegate_select.h";
+		};
+		4F815980205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158C9205D50EB00393585;
+		};
+		4FD16D4113B635AB001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-wnd.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-wnd.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		AA355E2C295B688F0061AA3D = {
+			path = "../Colors.h";
+			isa = PBXFileReference;
+			name = "Colors.h";
+			lastKnownFileType = "sourcecode.c.h";
+			sourceTree = "<group>";
+		};
+		4F8157DA205D50B600393585 = {
+			isa = PBXGroup;
+			name = VST3_SDK;
+			children = (
+				4F8158BB205D50EB00393585,
+				4F8158DC205D50EB00393585,
+				4F8157DB205D50EA00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F78D8E613B63BA40032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlug_include_in_plug_hdr.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlug_include_in_plug_hdr.h";
+		};
+		4FD16D4513B635C8001D0217 = {
+			path = "../../iPlug2/WDL/swell/swellappmain.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "swellappmain.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F2FB1522A0047420027AB66 = {
+			path = "wavenet.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F1A527D205D911900CF2908 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugVST3.h";
+		};
+		4F8157E4205D50EA00393585 = {
+			path = main;
+			isa = PBXGroup;
+			children = (
+				4F8157E8205D50EA00393585,
+				4F8157E9205D50EA00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F8158C9205D50EB00393585 = {
+			path = "fobject.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FBCC1B21FD5AE8500EFE550 = {
+			inputPaths = (
+			);
+			buildActionMask = 2147483647;
+			shellPath = "/bin/sh";
+			isa = PBXShellScriptBuildPhase;
+			runOnlyForDeploymentPostprocessing = 0;
+			outputPaths = (
+			);
+			shellScript = "set -eu\npython3 -B ../scripts/prepare_resources-mac.py\n../../iPlug2/WDL/swell/swell_resgen.sh ../resources/main.rc\n";
+			files = (
+			);
+			name = "Run Script - prepare_resources-mac.py";
+			alwaysOutOfDate = 1;
+		};
+		19C28FB8FE9D52D311CA2CBB = {
+			isa = PBXGroup;
+			name = Products;
+			children = (
+				4FD16A0913B63081001D0217,
+				4F9828E0140A9EB700F3FCC1,
+				4F78DB5F13B6462B0032E0F3,
+			);
+			sourceTree = "<group>";
+		};
+		4FD16D4213B635AB001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D4113B635AB001D0217;
+			settings = {
+				COMPILER_FLAGS = "-Wno-unreachable-code -Wno-shorten-64-to-32 -Wno-deprecated-implementations";
+			};
+		};
+		4FB1F58120E4AFEE004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsMac.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "IGraphicsMac.mm";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F9828AF140A9EB700F3FCC1 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4FD16D4613B635C8001D0217 = {
+			path = "../../iPlug2/WDL/swell/swellappmain.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swellappmain.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F81587E205D50EA00393585 = {
+			path = "vstaudioeffect.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		AA341E1F2B9E5A530069C260 = {
+			isa = PBXBuildFile;
+			fileRef = AA341E1B2B9E5A530069C260;
+		};
+		4F2FB1532A0047420027AB66 = {
+			path = "get_dsp.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		35A3DC85E447487D83F73AE5 = {
+			isa = PBXBuildFile;
+			fileRef = 9B5126BB8C8AC180004CF463;
+			settings = {
+				COMPILER_FLAGS = "-fobjc-arc";
+			};
+		};
+		DA5A00012608202600000001 = {
+			isa = PBXBuildFile;
+			fileRef = 4F037D75261F9DB400A752B5;
+		};
+		4F8157E2205D50EA00393585 = {
+			path = "pluginview.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F815996205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F815894205D50EB00393585;
+		};
+		4F2FB16B2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13F2A0047420027AB66;
+		};
+		4F8158C7205D50EB00393585 = {
+			path = "fdynlib.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FB1F58220E4AFEE004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsWin.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IGraphicsWin.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16D3A13B63582001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D3913B63582001D0217;
+		};
+		B8EA6B932203868500D23A86 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_Common.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugVST3_Common.h";
+		};
+		4F9828E0140A9EB700F3FCC1 = {
+			path = "DessAmp.vst3";
+			isa = PBXFileReference;
+			includeInIndex = 0;
+			explicitFileType = "wrapper.cfbundle";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		4F10D3D3203A6711003EF82A = {
+			path = "../../iPlug2/Dependencies/IPlug/RTAudio/RtAudio.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "RtAudio.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		AA341E1D2B9E5A530069C260 = {
+			isa = PBXBuildFile;
+			fileRef = AA341E1B2B9E5A530069C260;
+		};
+		4F815896205D50EB00393585 = {
+			path = "vstsinglecomponenteffect.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16D2213B6351C001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-functions.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "swell-functions.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F2FB1512A0047420027AB66 = {
+			path = "activations.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F8158D9205D50EB00393585 = {
+			path = source;
+			isa = PBXGroup;
+			children = (
+				4F8158DA205D50EB00393585,
+				4F8158DB205D50EB00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F03A55D20A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphics.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphics.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FF016F6134E14E2001447BA = {
+			path = "../../iPlug2/WDL/wdlstring.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "wdlstring.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4FD16D4313B635B2001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "swell.cpp";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F8158C1205D50EB00393585 = {
+			path = "fbuffer.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		1DEB913F08733D840010E9CD = {
+			baseConfigurationReference = 4FDA600620B586AC00C49ABA;
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				STRIP_INSTALLED_PRODUCT = NO;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				INFOPLIST_EXPAND_BUILD_SETTINGS = YES;
+				INSTALL_PATH = "/";
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				INSTALL_OWNER = root;
+				ONLY_ACTIVE_ARCH = YES;
+				GCC_PREFIX_HEADER = "$IPLUG_PATH/IPlugOBJCPrefix.pch";
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				EXECUTABLE_EXTENSION = "";
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				DEPLOYMENT_LOCATION = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				INFOPLIST_PREPROCESS = NO;
+				CLANG_WARN_COMMA = YES;
+				PRECOMPS_INCLUDE_HEADERS_FROM_BUILT_PRODUCTS_DIR = NO;
+				WRAPPER_EXTENSION = "";
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				SYMROOT = "../build-mac";
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				SDKROOT = "$(BASE_SDK_MAC)";
+				GCC_VERSION = "$(COMPILER)";
+				OTHER_LDFLAGS = (
+					"$(EXTRA_LNK_FLAGS)",
+					"$(ALL_FRAMEWORKS)",
+				);
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				INSTALL_GROUP = admin;
+				DEAD_CODE_STRIPPING = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"$(GCC_CFLAGS)",
+				);
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				ENABLE_TESTABILITY = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				HEADER_SEARCH_PATHS = (
+					"$(EXTRA_INC_PATHS)",
+					"$(IPLUG_INC_PATHS)",
+				);
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)";
+				LIBRARY_SEARCH_PATHS = "$(EXTRA_LIB_PATHS)";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				PRODUCT_NAME = "$(BINARY_NAME)";
+				GENERATE_PKGINFO_FILE = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				GCC_WARN_ABOUT_DEPRECATED_FUNCTIONS = NO;
+				GCC_WARN_UNDECLARED_SELECTOR = NO;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				GCC_OPTIMIZATION_LEVEL = "$(DEBUG_OPTIMIZE)";
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNUSED_FUNCTION = NO;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				SKIP_INSTALL = NO;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(DEBUG_DEFS)",
+					"$(EXTRA_DEBUG_DEFS)",
+					"$(ALL_DEFS)",
+					"$(EXTRA_ALL_DEFS)",
+				);
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+			};
+			name = Debug;
+		};
+		4F2FB16C2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB13F2A0047420027AB66;
+		};
+		4FD16D4013B635A0001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D3F13B635A0001D0217;
+			settings = {
+				COMPILER_FLAGS = "-Wno-unreachable-code -Wno-shorten-64-to-32 -Wno-deprecated-implementations";
+			};
+		};
+		4F63695120A463090022C370 = {
+			path = "../../iPlug2/IGraphics/Controls";
+			isa = PBXGroup;
+			name = Controls;
+			children = (
+				4F7C4954255DDF8600DF7588,
+				4F7C4949255DDF8600DF7588,
+				4F7C4947255DDF8600DF7588,
+			);
+			sourceTree = "<group>";
+		};
+		4F6369EE20A466470022C370 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6369E920A466470022C370;
+		};
+		32C88E010371C26100C91783 = {
+			isa = PBXGroup;
+			name = "Other Sources";
+			children = (
+				4FF7B0D4156A825000E6CB12,
+				4FDA600620B586AC00C49ABA,
+			);
+			sourceTree = "<group>";
+		};
+		4F8157E0205D50EA00393585 = {
+			path = "memorystream.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F815994205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F815890205D50EB00393585;
+		};
+		4F8158C5205D50EB00393585 = {
+			path = "fdebug.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FB1F58020E4AFEE004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsIOS.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "IGraphicsIOS.mm";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4FD16D0413B634AA001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-dlg.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "swell-dlg.mm";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F1A528C205D916F00CF2908 = {
+			isa = PBXBuildFile;
+			fileRef = 4F1A528A205D916F00CF2908;
+		};
+		4FFF72B8214BB71400839091 = {
+			path = "../resources/main.rc";
+			isa = PBXFileReference;
+			name = "main.rc";
+			lastKnownFileType = text;
+			sourceTree = "<group>";
+		};
+		4F2FB17E2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1442A0047420027AB66;
+		};
+		4FD16D4413B635B2001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D4313B635B2001D0217;
+			settings = {
+				COMPILER_FLAGS = "-Wno-unreachable-code -Wno-shorten-64-to-32 -Wno-deprecated-implementations";
+			};
+		};
+		4FD7C3A1203372AD009DBA2C = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			path = "../../iPlug2/IPlug/IPlugEditorDelegate.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugEditorDelegate.h";
+		};
+		4F9C097E224D26B40050309D = {
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_ControllerBase.h";
+			isa = PBXFileReference;
+			name = "IPlugVST3_ControllerBase.h";
+			lastKnownFileType = "sourcecode.c.h";
+			sourceTree = "<group>";
+		};
+		4FB1F58920E4B004004157C8 = {
+			isa = PBXBuildFile;
+			fileRef = 4FB1F58120E4AFEE004157C8;
+		};
+		AA341E1B2B9E5A530069C260 = {
+			path = "../ToneStack.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "ToneStack.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F815894205D50EB00393585 = {
+			path = "vstrepresentation.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F7C4956255DDFC300DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4949255DDF8600DF7588;
+		};
+		4FF016F4134E14E2001447BA = {
+			path = "../../iPlug2/WDL/mutex.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "mutex.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4F2FB1BE2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1522A0047420027AB66;
+		};
+		4F2EA978203A50EA008E4850 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2EA977203A50E9008E4850;
+		};
+		4F78D8FE13B63BA50032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugStructs.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugStructs.h";
+		};
+		4F815995205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F815892205D50EB00393585;
+		};
+		4FD16D0513B634AA001D0217 = {
+			isa = PBXBuildFile;
+			fileRef = 4FD16D0413B634AA001D0217;
+			settings = {
+				COMPILER_FLAGS = "-Wno-unreachable-code -Wno-shorten-64-to-32 -Wno-deprecated-implementations";
+			};
+		};
+		AD20260726000000000000B4 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260726000000000000C1;
+		};
+		4F78DB5F13B6462B0032E0F3 = {
+			path = "DessAmp.component";
+			isa = PBXFileReference;
+			includeInIndex = 0;
+			explicitFileType = "wrapper.cfbundle";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		4F472105209B37A100A0A0A8 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_View.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugVST3_View.h";
+		};
+		4F78D91813B63BA50032E0F3 = {
+			isa = PBXBuildFile;
+			fileRef = 4F78D90413B63BA50032E0F3;
+		};
+		AD20260813000000000000C4 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260813000000000000A3;
+		};
+		B8E22A0C220268C4007CBF4C = {
+			isa = PBXBuildFile;
+			fileRef = B8E22A0A220268C4007CBF4C;
+		};
+		4F81597F205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158C7205D50EB00393585;
+		};
+		4F1A528A205D916F00CF2908 = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/AUv2/IPlugAU.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugAU.cpp";
+		};
+		AA341E1C2B9E5A530069C260 = {
+			path = "../ToneStack.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "ToneStack.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F3AE1DF12C0E5E2001FD7A4 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = YES;
+				MARKETING_VERSION = "0.2.5";
+				INFOPLIST_FILE = "../resources/DessAmp-AU-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = component;
+				OTHER_REZFLAGS = "-d ppc_$ppc -d i386_$i386 -I /System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Versions/A/Headers -I $CA_SDK/AudioUnits/AUPublic/AUBase";
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Manual;
+				PRODUCT_NAME = DessAmp;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_PLUGIN_DEFS)",
+					"$(EXTRA_AU_DEFS)",
+					"$(AU_DEFS)",
+					"$(inherited)",
+				);
+				OTHER_LDFLAGS = (
+					"$(AU_FRAMEWORKS)",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.audiounit.${BINARY_NAME}";
+				CURRENT_PROJECT_VERSION = "0.2.5";
+				REZ_SEARCH_PATHS = (
+					"/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Versions/A/Headers",
+					"$CA_SDK/AudioUnits/AUPublic/AUBase",
+				);
+			};
+			name = Tracer;
+		};
+		4F03A55C20A4621000EBDFFB = {
+			path = "../../iPlug2/IGraphics/IGraphics_select.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IGraphics_select.h";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F7C4957255DDFC300DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4947255DDF8600DF7588;
+		};
+		4F7C495D255DDFC400DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4947255DDF8600DF7588;
+		};
+		4FF016F5134E14E2001447BA = {
+			path = "../../iPlug2/WDL/ptrlist.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "ptrlist.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		1DEB913E08733D840010E9CD = {
+			isa = XCConfigurationList;
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+			buildConfigurations = (
+				1DEB913F08733D840010E9CD,
+				1DEB914008733D840010E9CD,
+				528359A90D7F0C3A00577159,
+			);
+		};
+		4F78D90413B63BA50032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugParameter.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugParameter.cpp";
+		};
+		4F815892205D50EB00393585 = {
+			path = "vstpresetfile.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F3862EF2014BBEC0009F402 = {
+			isa = PBXBuildFile;
+			fileRef = 4F3862ED2014BBEC0009F402;
+		};
+		AD20260726000000000000D4 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260726000000000000C2;
+		};
+		4F2FB19F2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB14B2A0047420027AB66;
+		};
+		4FD52135202A5BD000A4D22A = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/AUv2/dfx-au-utilities.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "dfx-au-utilities.h";
+		};
+		4F8158D5205D50EB00393585 = {
+			path = thread;
+			isa = PBXGroup;
+			children = (
+				4F8158D9205D50EB00393585,
+			);
+			sourceTree = "<group>";
+		};
+		4F6369ED20A466470022C370 = {
+			isa = PBXBuildFile;
+			fileRef = 4F6369E920A466470022C370;
+		};
+		4F815993205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F81588E205D50EB00393585;
+		};
+		4F037D75261F9DB400A752B5 = {
+			path = "../resources/Images.xcassets";
+			isa = PBXFileReference;
+			name = "Images.xcassets";
+			lastKnownFileType = "folder.assetcatalog";
+			sourceTree = "<group>";
+		};
+		AD20260813000000000000B3 = {
+			isa = PBXBuildFile;
+			fileRef = AD20260813000000000000A1;
+		};
+		4F8C10E220BA2796006320CD = {
+			isa = PBXBuildFile;
+			fileRef = 4F8C10DE20BA2796006320CD;
+		};
+		4F815990205D51F000393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F815885205D50EA00393585;
+		};
+		B8E22A0A220268C4007CBF4C = {
+			indentWidth = 2;
+			sourceTree = "<group>";
+			isa = PBXFileReference;
+			tabWidth = 2;
+			path = "../../iPlug2/IPlug/VST3/IPlugVST3_ProcessorBase.cpp";
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "IPlugVST3_ProcessorBase.cpp";
+		};
+		4F8158E7205D50EB00393585 = {
+			path = "funknown.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F9828AA140A9EB700F3FCC1 = {
+			productInstallPath = "$(HOME)/Library/Bundles";
+			buildConfigurationList = 4F9828DC140A9EB700F3FCC1;
+			productReference = 4F9828E0140A9EB700F3FCC1;
+			productType = "com.apple.product-type.bundle";
+			productName = IPlugExample;
+			isa = PBXNativeTarget;
+			buildPhases = (
+				4FBCC1B41FD5AEB700EFE550,
+				4F9828AF140A9EB700F3FCC1,
+				4F9828B5140A9EB700F3FCC1,
+				4F9828D7140A9EB700F3FCC1,
+			);
+			dependencies = (
+			);
+			name = VST3;
+			buildRules = (
+			);
+		};
+		089C166AFE841209C02AAC07 = {
+			isa = PBXGroup;
+			name = IPlugExample;
+			children = (
+				4F2FB1392A0047420027AB66,
+				4F2FB1452A0047420027AB66,
+				AA355E2C295B688F0061AA3D,
+				52FBBED30D0CF143001C8B8A,
+				4F3862EE2014BBEC0009F402,
+				4F3862ED2014BBEC0009F402,
+				9B5126BB8C8AC180004CF463,
+				AA341E1B2B9E5A530069C260,
+				AA341E1C2B9E5A530069C260,
+				089C167CFE841241C02AAC07,
+				32C88E010371C26100C91783,
+				089C1671FE841209C02AAC07,
+				19C28FB8FE9D52D311CA2CBB,
+			);
+			sourceTree = "<group>";
+		};
+		4F81597D205D50EB00393585 = {
+			isa = PBXBuildFile;
+			fileRef = 4F8158C1205D50EB00393585;
+		};
+		4F78D90513B63BA50032E0F3 = {
+			indentWidth = 2;
+			sourceTree = SOURCE_ROOT;
+			isa = PBXFileReference;
+			tabWidth = 2;
+			fileEncoding = 4;
+			path = "../../iPlug2/IPlug/IPlugMidi.h";
+			lastKnownFileType = "sourcecode.c.h";
+			name = "IPlugMidi.h";
+		};
+		4F78D9FA13B63CA10032E0F3 = {
+			isa = PBXGroup;
+			name = APP;
+			children = (
+				4F10D3D1203A6700003EF82A,
+				4F1A5280205D913300CF2908,
+				4F1A527F205D913200CF2908,
+				4F690C9A203A345100A4A13E,
+				4F690CA0203A398900A4A13E,
+				4F690CA2203A45C700A4A13E,
+				4F2EA977203A50E9008E4850,
+			);
+			sourceTree = "<group>";
+		};
+		4F7C4960255DDFC500DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4947255DDF8600DF7588;
+		};
+		4F3AE1DD12C0E5E2001FD7A4 = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				DEAD_CODE_STRIPPING = YES;
+				MARKETING_VERSION = "0.2.5";
+				INFOPLIST_FILE = "../resources/DessAmp-AU-Info.plist";
+				SKIP_INSTALL = NO;
+				MACOSX_DEPLOYMENT_TARGET = "12.0";
+				CODE_SIGNING_ALLOWED = NO;
+				CODE_SIGNING_REQUIRED = NO;
+				DSTROOT = "$(PROJECT_TEMP_DIR)/LocalProducts/$(TARGET_NAME)";
+				WRAPPER_EXTENSION = component;
+				OTHER_REZFLAGS = "-d ppc_$ppc -d i386_$i386 -I /System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Versions/A/Headers -I $CA_SDK/AudioUnits/AUPublic/AUBase";
+				INSTALL_PATH = "/";
+				ARCHS = arm64;
+				CODE_SIGN_STYLE = Manual;
+				PRODUCT_NAME = DessAmp;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(EXTRA_PLUGIN_DEFS)",
+					"$(EXTRA_AU_DEFS)",
+					"$(AU_DEFS)",
+					"$(inherited)",
+				);
+				OTHER_LDFLAGS = (
+					"$(AU_FRAMEWORKS)",
+					"$(inherited)",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.AlexanderDess.audiounit.${BINARY_NAME}";
+				CURRENT_PROJECT_VERSION = "0.2.5";
+				REZ_SEARCH_PATHS = (
+					"/System/Library/Frameworks/CoreServices.framework/Frameworks/CarbonCore.framework/Versions/A/Headers",
+					"$CA_SDK/AudioUnits/AUPublic/AUBase",
+				);
+			};
+			name = Debug;
+		};
+		4F7C4955255DDFC300DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4954255DDF8600DF7588;
+		};
+		4FD52136202A5BD000A4D22A = {
+			isa = PBXBuildFile;
+			fileRef = 4FD52134202A5BD000A4D22A;
+		};
+		4F6FD2AF22675B6300FC59E6 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsCoreText.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "IGraphicsCoreText.mm";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F7C495B255DDFC400DF7588 = {
+			isa = PBXBuildFile;
+			fileRef = 4F7C4954255DDF8600DF7588;
+		};
+		4F2FB1BD2A0047430027AB66 = {
+			isa = PBXBuildFile;
+			fileRef = 4F2FB1522A0047420027AB66;
+		};
+		4FD16D2B13B6353C001D0217 = {
+			path = "../../iPlug2/WDL/swell/swell-internal.h";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.c.h";
+			name = "swell-internal.h";
+			sourceTree = SOURCE_ROOT;
+			fileEncoding = 4;
+		};
+		4FB1F58620E4AFEF004157C8 = {
+			path = "../../iPlug2/IGraphics/Platforms/IGraphicsMac_view.mm";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.objcpp";
+			name = "IGraphicsMac_view.mm";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F815890205D50EB00393585 = {
+			path = "vstparameters.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F3862ED2014BBEC0009F402 = {
+			path = "../NeuralAmpModeler.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			name = "NeuralAmpModeler.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F2FB13E2A0047420027AB66 = {
+			path = "dsp.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F78D95C13B63BA50032E0F3 = {
+			isa = PBXBuildFile;
+			fileRef = 4F78D90413B63BA50032E0F3;
+		};
+		4F8158D3205D50EB00393585 = {
+			path = "updatehandler.cpp";
+			isa = PBXFileReference;
+			lastKnownFileType = "sourcecode.cpp.cpp";
+			sourceTree = "<group>";
+			fileEncoding = 4;
+		};
+		4F8C10E320BA2796006320CD = {
+			isa = PBXBuildFile;
+			fileRef = 4F8C10DE20BA2796006320CD;
+		};
+		4F5F344420C0226200487201 = {
+			isa = PBXBuildFile;
+			fileRef = 4F5F344020C0226200487201;
+		};
+	};
+	rootObject = 089C1669FE841209C02AAC07;
+}

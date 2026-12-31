@@ -4,7 +4,7 @@ My two favorite amps are my ENGL Fireball and my EVH 5150III Stealth. Lugging bo
 
 These days I prefer a quieter option. The kids are asleep by the time I get to play, so I put those two heavy, brutal amps in one plug-in. That’s **DessAmp**.
 
-**[Download DessAmp 0.2.5 for Mac](https://github.com/appdess/DessDSP/releases/download/v0.2.5/DessAmp-0.2.5-mac-arm64.pkg)** · [Release notes](https://github.com/appdess/DessDSP/releases/tag/v0.2.5) · Free beta · Apple silicon · macOS 12 or later
+**[Download DessAmp 0.2.5 for Mac](https://github.com/appdess/DessDSP/releases/download/v0.2.5/DessAmp-0.2.5-mac-arm64.pkg)** · [Release notes](https://github.com/appdess/DessDSP/releases/tag/v0.2.5) · [Build from source](BUILDING.md) · Free beta · Apple silicon · macOS 12 or later
 
 ![DessAmp running Vanta Lead, with Clean, Crunch, Lead and Fire along the bottom](docs/screenshots/vanta-lead.webp)
 
@@ -87,6 +87,15 @@ Select a control, choose **Learn** and move the switch or pedal on your controll
 **Double Take** keeps the original in time. **Delay** sets how late the copy plays. **Humanize** varies the copy’s timing and level at each pick attack and adds a slow drift between notes. **Width** pans the takes apart. **Mix** balances them, with equal levels at halfway.
 
 </details>
+
+## In the source tree
+
+- [DessAmp](DessAmp) contains the editor, preset handling, pedals and Mac targets.
+- [Vanta](NeuralAmpModelerCore/NAM/vanta/Preamp.h) models the preamp circuit. [Power.h](NeuralAmpModelerCore/NAM/vanta/Power.h) models the power stage and its feedback.
+- [Fire](NeuralAmpModelerCore/NAM/vanta/Fire.h) runs the conditioned neural amp. [HeadBank.h](NeuralAmpModelerCore/NAM/vanta/HeadBank.h) handles switching between the four voices.
+- [DessCab](DessCab/README.md) contains the three cabinet designs and the moving mic. You can generate all three in a local build.
+
+The [build guide](BUILDING.md) explains how to generate the three virtual cabinets and import the factory sounds from the signed release. The Fire weights and my Sheffield Mix recording are packaged separately from the source. The first-party code is available under the [MIT license](LICENSE). See the [artwork terms](ARTWORK.md) and [component notices](THIRD_PARTY_NOTICES.md).
 
 ## Where I’m taking it
 
