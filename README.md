@@ -58,7 +58,7 @@ Drag the mic across the speaker or change its distance. Low Cut and High Cut wor
 
 ## Playing DessAmp
 
-Quit your DAW and open the signed, notarized Mac installer. It includes the standalone app, Audio Unit and VST3. Click **Customize** to choose formats. If 0.2.3 appeared damaged or incomplete, install 0.2.5 over it. If you also installed a separate copy in your home folder, move it out of the Applications or plug-in folder first so your host sees a single copy.
+Quit your DAW and open the signed, notarized Mac installer. It includes the standalone app, Audio Unit and VST3. Click **Customize** to choose formats.
 
 Open **DessAmp** in Applications or insert the plug-in on a guitar track. Logic Pro uses the Audio Unit. The standalone app needs microphone access to hear the guitar input on your interface.
 
