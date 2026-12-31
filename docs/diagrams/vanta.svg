@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 400 245" role="img" aria-labelledby="heading detail">
+  <title id="heading">Vanta · White Box modeling</title>
+  <desc id="detail">The input drives a tube stage. A coupling capacitor feeds the next stage. A feedback path returns a portion of the power amp output to its input.</desc>
+  <defs>
+    <linearGradient id="slate" x1="0%" y1="0%" x2="95%" y2="100%">
+      <stop stop-color="#181f2a"/>
+      <stop offset="1" stop-color="#0b1019"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="399" height="244" rx="12" fill="url(#slate)" stroke="#343d49"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="22" y="27" font-size="17" font-weight="700" fill="#f3f6fa">Vanta</text>
+    <text x="378" y="25" text-anchor="end" font-size="11.5" letter-spacing="1.6" font-weight="600" fill="#7bcff5">WHITE BOX</text>
+    <path d="M22 39H378" stroke="#39404a" stroke-width=".7"/>
+    <g transform="translate(29 48)">
+      <g fill="none" stroke="#d6dbe2" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M8 90H56m0 0h8m5 0h8m5 0h8m5 0h8m5 0h7M66 74h38m-19 0V37h59M85 37v-5l-4-3 8-4-8-4 8-4-4-3V8m-9 0h18M66 105h38m-19 0v19m-11 0h22m-18 5h14m-10 5h6"/>
+        <circle cx="85" cy="90" r="38"/>
+        <path d="M144 22v30m10-30v30m0-15h43v45h36m-5-4 5 4-5 4M197 62v5M232 46l76 44-76 44zM308 90h24"/>
+        <path d="M317 90v66H214v-54h18" stroke="#7bcff5" stroke-dasharray="4 4"/>
+        <path d="M240 82h8m-4-4v8m-4 16h8"/>
+      </g>
+      <g text-anchor="middle" fill="#e2e8ef" font-size="14" font-weight="500">
+        <text x="22" y="73">Input</text><text x="85" y="158">Tube</text>
+        <text x="149" y="14">Coupling cap</text>
+        <text x="260" y="35">Power amp</text>
+        <text x="293" y="60">Out</text>
+        <text x="267" y="177" fill="#7bcff5">Feedback</text>
+      </g>
+      <circle cx="317" cy="90" r="3" fill="#7bcff5"/>
+    </g>
+  </g>
+</svg>

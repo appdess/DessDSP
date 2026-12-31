@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="490" viewBox="0 0 400 245" role="img" aria-labelledby="heading detail">
+  <title id="heading">Fire · Black Box modeling</title>
+  <desc id="detail">The same input and settings go to the amplifier and the network. The difference between their outputs guides updates to the network while training.</desc>
+  <defs>
+    <linearGradient id="slate" x1="0%" y1="0%" x2="95%" y2="100%">
+      <stop stop-color="#181f2a"/>
+      <stop offset="1" stop-color="#0b1019"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="399" height="244" rx="12" fill="url(#slate)" stroke="#343d49"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif">
+    <text x="22" y="27" font-size="17" font-weight="700" fill="#f3f6fa">Fire</text>
+    <text x="378" y="25" text-anchor="end" font-size="11.5" letter-spacing="1.6" font-weight="600" fill="#ffb574">BLACK BOX</text>
+    <path d="M22 39H378" stroke="#39404a" stroke-width=".7"/>
+    <g transform="translate(29 48)">
+      <g fill="none" stroke="#d6dbe2" stroke-width="1.55" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M17 89H53V27H102M53 89V128H99M239 27H294V71M241 128H294V106"/>
+        <path d="m97 23 5 4-5 4m-3 93 5 4-5 4m192-64 3 5 4-5m-8 43 4-5 4 5"/>
+        <circle cx="294" cy="89" r="16"/><path d="M287 89h14"/>
+        <rect x="102" y="9" width="137" height="36" rx="4"/>
+        <rect x="99" y="84" width="142" height="72" rx="4"/>
+        <path stroke="#ffb574" stroke-dasharray="4 4" d="M310 89H326V174H170V156m-4 5 4-5 4 5"/>
+      </g>
+      <g stroke="#ffb574" stroke-opacity=".68" stroke-width=".7" fill="none">
+        <path d="M134 98L170 95L206 98"/>
+        <path d="M134 98L170 104L206 98"/>
+        <path d="M134 98L170 113L206 98"/>
+        <path d="M134 98L170 122L206 98"/>
+        <circle cx="134" cy="98" r="3" fill="#ffb574"/><circle cx="206" cy="98" r="3" fill="#ffb574"/>
+        <path d="M134 109L170 95L206 109"/>
+        <path d="M134 109L170 104L206 109"/>
+        <path d="M134 109L170 113L206 109"/>
+        <path d="M134 109L170 122L206 109"/>
+        <circle cx="134" cy="109" r="3" fill="#ffb574"/><circle cx="206" cy="109" r="3" fill="#ffb574"/>
+        <path d="M134 120L170 95L206 120"/>
+        <path d="M134 120L170 104L206 120"/>
+        <path d="M134 120L170 113L206 120"/>
+        <path d="M134 120L170 122L206 120"/>
+        <circle cx="134" cy="120" r="3" fill="#ffb574"/><circle cx="206" cy="120" r="3" fill="#ffb574"/>
+        <circle cx="170" cy="95" r="3" fill="#ffb574"/><circle cx="170" cy="104" r="3" fill="#ffb574"/><circle cx="170" cy="113" r="3" fill="#ffb574"/><circle cx="170" cy="122" r="3" fill="#ffb574"/>
+      </g>
+      <g text-anchor="middle" fill="#e2e8ef" font-size="14" font-weight="500">
+        <text x="25" y="77">Input</text><text x="170" y="32">Real amp</text>
+        <text x="170" y="144">Network</text>
+        <text x="244" y="73" fill="#ffb574">Error</text>
+      </g>
+      <circle cx="53" cy="89" r="3" fill="#ffb574"/>
+    </g>
+  </g>
+</svg>

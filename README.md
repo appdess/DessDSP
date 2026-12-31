@@ -4,23 +4,29 @@ My two favorite amps are my ENGL Fireball and my EVH 5150III Stealth. Lugging bo
 
 These days I prefer a quieter option. The kids are asleep by the time I get to play, so I put those two heavy, brutal amps in one plug-in. That’s **DessAmp**.
 
-**[Download DessAmp 0.2.3 for Mac](https://github.com/appdess/DessDSP/releases/tag/v0.2.3)** · Beta · Apple silicon · macOS 12 or later · Standalone, Audio Unit and VST3
+**[Download DessAmp 0.2.5 for Mac](https://github.com/appdess/DessDSP/releases/download/v0.2.5/DessAmp-0.2.5-mac-arm64.pkg)** · [Release notes](https://github.com/appdess/DessDSP/releases/tag/v0.2.5) · Free beta · Apple silicon · macOS 12 or later
 
 ![DessAmp running Vanta Lead, with Clean, Crunch, Lead and Fire along the bottom](docs/screenshots/vanta-lead.webp)
 
-I’m Alexander Dess. DessDSP is where I work on guitar software with OpenAI Codex. DessAmp is free on Mac.
-
-[Installation and release notes](https://github.com/appdess/DessDSP/releases) · [Feedback and ideas](https://github.com/appdess/DessDSP/issues)
+I’m Alexander Dess. I built DessAmp with OpenAI Codex. [See the amps in action](https://agipilled.blog/dsp/#tour) or [hear the same riffs through both amps and four cabinets](https://agipilled.blog/dsp/story#listen).
 
 ## Two ways to model an amp
 
-**Black-box modeling** learns how an amp changes a signal from recordings of what goes in and what comes out. **White-box modeling** starts with the circuit and calculates how its components interact as you play. I used the first for Fire and the second for Vanta.
+For Fire I had recordings of the amp. For Vanta I had a circuit to work from. I wanted to find out what each approach could tell me about the amps I’d been carrying to gigs.
 
-### Fire · My Fireball at 52 settings
+[Read the full build story on AGIpilled](https://agipilled.blog/dsp/story#story) for the recording setup, the listening examples and two interactive experiments. You can blend Fire’s weights or change a capacitor in Vanta and see how it affects the low end.
+
+### Fire · Black-box modeling
+
+Black-box modeling learns the relationship between what goes into an amp and what comes out. I played the same 190-second test signal through my Fireball at 52 settings, returned the output through a load box and recorded it with my audio interface. That kept the cabinet and mic separate.
+
+![Fire training diagram. The same input goes through a real amp and a network. The trainer uses the difference between the two outputs to adjust the network.](docs/diagrams/fire.svg)
 
 A single capture is a snapshot of the amp with the knobs in one position. I mostly play the lead channel on my Fireball, so I kept both volumes and the switches fixed. The five knobs I use are **Gain, Bass, Middle, Treble and Presence**.
 
 With Codex, I adapted the A2 Full WaveNet from [Neural Amp Modeler (NAM)](https://github.com/sdatkinson/neural-amp-modeler). We gave the network the recent history of the guitar signal and the five knob positions. This is called **conditioning**. One model can then predict what comes out of the amp even between the settings I recorded.
+
+At 48 kHz the network can use the current sample and the preceding 6,346 samples. That gives it about 132 milliseconds of playing history without waiting for any future notes.
 
 I used 46 settings for training, one to choose between four training runs and five for the final test. The mean **error-to-signal ratio (ESR)** was **0.0220**. After subtracting the prediction from the recording, the remaining energy averaged 2.20% of the recorded signal energy. The worst setting measured 3.05%. The test used new knob positions with the same input recording.
 
@@ -28,11 +34,15 @@ I used 46 settings for training, one to choose between four training runs and fi
 
 **Tight and Focus aren’t on my Fireball.** I wanted to see how far we could shape the amp in software. We fine-tuned three variations and blended their weights with the original. At zero on both knobs you get the model I measured. With both at 5, each of the 10,304 adjustable weights is the average of its four versions. Only one network processes the guitar.
 
-### Vanta · A three-channel tube circuit
+### Vanta · White-box modeling
+
+White-box modeling starts with the components and how they connect. Each incoming sample changes the circuit voltages. The charge left on the capacitors affects how the next sample travels through the amp.
+
+![Vanta circuit diagram. A tube drives a coupling capacitor and a power stage. A feedback path returns part of the output to the power stage input.](docs/diagrams/vanta.svg)
 
 My Stealth was the inspiration for Vanta. Codex helped me write a C++ circuit model with separate **Clean, Crunch and Lead** paths feeding a shared power amp. On Crunch, a 4.7 nF capacitor lets high frequencies bypass part of the Gain control. Turning that knob changes the frequency balance as well as the drive.
 
-For each step the model solves for voltages and currents around the 12AX7 stages and keeps track of the charge on the capacitors. At a 48 kHz session rate it does that four times per sample. **Presence** and **Resonance** change the power amp’s feedback. **Volume** on the head drives that stage. **Output** sets the final level.
+At a 48 kHz session rate the model solves for voltages and currents around the 12AX7 stages four times per sample. **Presence** and **Resonance** change the power amp’s feedback. **Volume** on the head drives that stage. **Output** sets the final level.
 
 The transformer and power supply are approximations. I haven’t measured a full match to my own Stealth. The ESR figures above apply to Fire.
 
@@ -48,7 +58,17 @@ Drag the mic across the speaker or change its distance. Low Cut and High Cut wor
 
 ## Playing DessAmp
 
-Choose your interface and guitar input in **Preferences**. Click **Match** beside Input and play your loudest chords for five seconds. DessAmp sets a fixed trim. If the interface clips, turn down its gain first. The tuner has a **Mute** switch.
+Quit your DAW and open the signed, notarized Mac installer. It includes the standalone app, Audio Unit and VST3. Click **Customize** to choose formats. If 0.2.3 appeared damaged or incomplete, install 0.2.5 over it. If you also installed a separate copy in your home folder, move it out of the Applications or plug-in folder first so your host sees a single copy.
+
+Open **DessAmp** in Applications or insert the plug-in on a guitar track. Logic Pro uses the Audio Unit. The standalone app needs microphone access to hear the guitar input on your interface.
+
+Choose your audio interface and mono guitar input in **Preferences**. Set the instrument input to Hi-Z and turn the hardware gain to minimum. **Input** starts at 0 dB and stays where you put it when switching between Vanta and Fire.
+
+If your interface manual gives a maximum instrument input level in dBu, click the gear icon, enter it under **Input headroom** and click **Apply**. Otherwise leave +16 dBu. [How input gain works](docs/input-calibration.md)
+
+![The gear menu with one instrument input headroom setting for Vanta and Fire](docs/screenshots/interface.webp)
+
+The tuner has a **Mute** switch for silent tuning.
 
 | Before the amp | After the cabinet |
 | --- | --- |
